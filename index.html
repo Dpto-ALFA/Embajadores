@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Guía para Embajadores - Dpto. Ayuda</title>
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+ <style>
+ body {
+ font-family: 'Poppins', sans-serif;
+ background: linear-gradient(135deg, #ffe6f2, #fff2f8);
+ margin: 0;
+ padding: 20px;
+ color: #4a3a3a;
+ }
+
+ .container {
+ max-width: 900px;
+ margin: 0 auto;
+ background: #fff;
+ padding: 40px;
+ border-radius: 30px;
+ box-shadow: 0 6px 20px rgba(255, 182, 193, 0.2);
+ border: 2px solid #ffd6e8;
+ }
+
+ h1 {
+ text-align: center;
+ color: #ff66a3;
+ font-size: 2.2em;
+ margin-bottom: 30px;
+ text-shadow: 0 0 6px rgba(255, 179, 217, 0.5);
+ }
+
+ h2 {
+ color: #ff8fc7;
+ border-left: 5px solid #ffb6d1;
+ padding-left: 10px;
+ margin-top: 40px;
+ font-size: 1.4em;
+ }
+
+ h3 {
+ color: #ff6fab;
+ margin-top: 20px;
+ font-weight: 600;
+ }
+
+ label { white-space: nowrap;
+ display: flex;
+ align-items: flex-start;
+ margin: 10px 0;
+ cursor: pointer;
+ background: #fff6fa;
+ padding: 12px 16px;
+ border-radius: 15px;
+ border: 1px solid #ffd6e8;
+ transition: 0.3s ease;
+ }
+
+ label:hover {
+ background: #ffe9f4;
+ transform: translateX(3px);
+ }
+
+ input[type="checkbox"] {
+ margin-right: 12px;
+ accent-color: #ff8fc7;
+ transform: scale(1.3);
+ margin-top: 4px;
+ }
+
+ hr {
+ border: none;
+ border-top: 2px dashed #ffd6e8;
+ margin: 35px 0;
+ }
+
+ .note {
+ font-size: 0.95em;
+ color: #555;
+ margin-bottom: 10px;
+ background: #fff4f8;
+ padding: 10px 14px;
+ border-radius: 12px;
+ border-left: 4px solid #ff8fc7;
+ }
+
+ footer {
+ text-align: center;
+ margin-top: 50px;
+ font-size: 1em;
+ color: #b76e79;
+ background: #fff0f6;
+ padding: 18px;
+ border-radius: 20px;
+ border: 1px solid #ffd6e8;
+ }
+
+ footer span {
+ color: #ff66a3;
+ font-weight: 600;
+ }
+ </style>
+</head>
+<body>
+ <div class="container">
+ <h1>Guía para Embajadores</h1>
+
+ <h2>APARTADO 1: Entradas y Salidas</h2>
+<p class="note">Canales y comandos obligatorios para registrar correctamente entrada y salida del servicio.</p>
+
+<h3>1. Avisos-equipo-global</h3>
+<label><input type="checkbox">Comando <strong>&nbsp;/entrar&nbsp;</strong> al iniciar turno.</label>
+<label><input type="checkbox">Comando <strong>&nbsp;/salir&nbsp;</strong> al finalizar turno.</label>
+<label><input type="checkbox">Comando <strong>&nbsp;!ht-entrada&nbsp;</strong> al entrar.</label>
+<label><input type="checkbox">Comando <strong>&nbsp;!ht-salida&nbsp;</strong> al salir.</label>
+
+<h3>2. Canal general-staff-alfa</h3>
+<label><input type="checkbox">Avisar: <strong>&nbsp;Entro de servicio&nbsp;</strong> o <strong>&nbsp;Entro fuera de servicio&nbsp;</strong>.</label>
+<label><input type="checkbox">Avisar: <strong>&nbsp;Salgo de servicio, quedan (nombres)&nbsp;</strong> o <strong>&nbsp;Salgo fuera de servicio&nbsp;</strong>.</label>
+
+<h3>3. Canal Avisos-salas-alfa</h3>
+<label><input type="checkbox">Escribir: <strong>&nbsp;Entro @De servicio&nbsp;</strong>.</label>
+<label><input type="checkbox">Escribir: <strong>&nbsp;Salgo @De servicio&nbsp;</strong>.</label>
+
+<h3>4. Canal Aviso Alfa Linces</h3>
+<label><input type="checkbox">Escribir: <strong>&nbsp;Entro @Dpto.Linces&nbsp;</strong>.</label>
+<label><input type="checkbox">Escribir: <strong>&nbsp;Salgo @Dpto.Linces&nbsp;</strong>.</label>
+
+<hr>
+
+ <h2>APARTADO 2: Oleadas</h2>
+<p class="note">Pueden ser públicas o privadas según el contexto. Para abrir oleada pública, consultá antes en Chat Staff. Si nadie responde, podés abrir. Si hay multijuego, esperá 10 minutos.</p>
+
+<h3>Comandos dentro del hotel</h3>
+<label><input type="checkbox"><strong>&nbsp;:wa&nbsp;</strong> — Abrir oleada.</label>
+<label><input type="checkbox"><strong>&nbsp;:wa0&nbsp;</strong> — Cancelar oleada.</label>
+
+<h3>Comandos en Discord (Actividad-hotel)</h3>
+<label><input type="checkbox"><strong>&nbsp;!a-publi&nbsp;</strong> — Abrir oleada.</label>
+<label><input type="checkbox"><strong>&nbsp;!c-publi&nbsp;</strong> — Cerrar oleada.</label>
+
+<hr>
+
+ <h2>APARTADO 3: Registro de Oleadas</h2>
+<p class="note">Debés realizar <strong>2 oleadas por semana</strong>. A fin de mes: mínimo 8.</p>
+
+<label><input type="checkbox">Oleada 1 — ¿Cumplida?</label>
+<label><input type="checkbox">Oleada 2 — ¿Cumplida?</label>
+
+<hr>
+
+ <h2>APARTADO 4: Inducciones</h2>
+<p class="note">Debés realizar <strong>1 inducción por semana</strong>. A fin de mes: mínimo 4.</p>
+<label><input type="checkbox">¿Inducción completada?</label>
+<hr>
+
+ <h2>APARTADO 5: Comandos del Embajador</h2>
+
+<h3>Advertencias y Sanciones</h3>
+<label><input type="checkbox">Recordá: <strong>&nbsp;Preadvertencia → Advertencia → Mute&nbsp;</strong>.</label>
+<label><input type="checkbox">Informar advertencias a los moderadores.</label>
+<label><input type="checkbox">Adjuntar o pedir pruebas si es necesario.</label>
+<label><input type="checkbox">Enviar advertencias y/o mute a <strong>&nbsp;informes-moderación&nbsp;</strong> y mencionar al @Dpto.Seguridad.</label>
+<label><input type="checkbox">Enviar pruebas a <strong>&nbsp;pruebas-emb-moderacion&nbsp;</strong>.</label>
+
+<h3>Comandos</h3>
+<label><input type="checkbox"><strong>&nbsp;:mod_mute [usuario] 60&nbsp;</strong> — Mute de 1 hora.</label>
+<label><input type="checkbox"><strong>&nbsp;:ban [usuario] 999999999 [motivo]&nbsp;</strong> — Solo usuarios vetados/publicidad.</label>
+<label><input type="checkbox"><strong>&nbsp;:kick [usuario]&nbsp;</strong> — Echa a un usuario.</label>
+
+</div>
+
+<footer>
+ Gracias por tu compromiso diario 🩷<br>
+ — Dpto. Alfa
+</footer>
+
+</body>
+</html>
